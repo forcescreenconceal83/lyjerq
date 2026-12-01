@@ -1,0 +1,10 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+torch
+yfinance
+jupyter
+ipykernel

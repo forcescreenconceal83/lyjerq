@@ -1,0 +1,27 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated model files
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Temporary outputs
+*.log
